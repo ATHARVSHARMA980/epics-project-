@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 45 33% 98%;
+    --foreground: 140 25% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 140 25% 12%;
+    --primary: 142 68% 28%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 45% 92%;
+    --secondary-foreground: 140 30% 16%;
+    --muted: 44 24% 94%;
+    --muted-foreground: 140 10% 40%;
+    --accent: 38 92% 92%;
+    --accent-foreground: 32 80% 24%;
+    --destructive: 0 78% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 42 20% 86%;
+    --input: 42 20% 84%;
+    --ring: 142 68% 28%;
+    --radius: 0.85rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      sans-serif;
+  }
+}
+
+.leaflet-container {
+  z-index: 10;
+  font-family: inherit;
+}

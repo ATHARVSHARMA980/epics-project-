@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none">
+  <rect width="240" height="160" rx="16" fill="#FFEDD5"/>
+  <circle cx="120" cy="80" r="46" fill="#FED7AA"/>
+  <circle cx="103" cy="74" r="13" fill="#EA580C"/>
+  <circle cx="137" cy="74" r="13" fill="#F97316"/>
+  <circle cx="120" cy="96" r="13" fill="#C2410C"/>
+  <text x="120" y="148" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#9A3412">KABULI CHANA</text>
+</svg>

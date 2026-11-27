@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none">
+  <rect width="240" height="160" rx="16" fill="#FCE7F3"/>
+  <circle cx="120" cy="80" r="46" fill="#FBCFE8"/>
+  <path d="M120 44c4 10 18 18 18 36a18 18 0 1 1-36 0c0-18 14-26 18-36z" fill="#BE185D"/>
+  <path d="M120 44v-8M114 42l6 4 6-4" stroke="#15803D" stroke-width="4" stroke-linecap="round"/>
+  <text x="120" y="148" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#831843">RED ONION</text>
+</svg>

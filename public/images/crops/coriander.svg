@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none">
+  <rect width="240" height="160" rx="16" fill="#DCFCE7"/>
+  <circle cx="120" cy="80" r="46" fill="#BBF7D0"/>
+  <path d="M120 112V62M120 82c-16-2-22-14-14-24 10 4 14 14 14 24zm0-8c16-2 22-14 14-24-10 4-14 14-14 24z" fill="#15803D" stroke="#166534" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="148" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#14532D">CORIANDER</text>
+</svg>

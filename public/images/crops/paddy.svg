@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none">
+  <rect width="240" height="160" rx="16" fill="#E0F2FE"/>
+  <circle cx="120" cy="80" r="46" fill="#BAE6FD"/>
+  <path d="M98 112c2-26 10-46 22-62 12 16 20 36 22 62" stroke="#15803D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M120 112V48" stroke="#65A30D" stroke-width="4" stroke-linecap="round"/>
+  <text x="120" y="148" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#0C4A6E">BASMATI PADDY</text>
+</svg>

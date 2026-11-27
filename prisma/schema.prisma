@@ -1,0 +1,39 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Product {
+  id           String    @id @default(cuid())
+  sellerName   String
+  crop         String
+  quantity     Float
+  unit         String
+  pricePerUnit Float
+  description  String
+  imageUrl     String
+  location     String
+  createdAt    DateTime  @default(now())
+  enquiries    Enquiry[]
+}
+
+model Enquiry {
+  id        String   @id @default(cuid())
+  productId String
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  buyerName String
+  message   String
+  createdAt DateTime @default(now())
+}
+
+model ChatMessage {
+  id            String   @id @default(cuid())
+  role          String
+  content       String
+  toolCallsJson String?
+  createdAt     DateTime @default(now())
+}

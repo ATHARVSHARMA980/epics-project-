@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none">
+  <rect width="240" height="160" rx="16" fill="#ECFCCB"/>
+  <circle cx="120" cy="80" r="46" fill="#D9F99D"/>
+  <ellipse cx="102" cy="74" rx="14" ry="11" fill="#CA8A04"/>
+  <ellipse cx="136" cy="70" rx="14" ry="11" fill="#EAB308"/>
+  <ellipse cx="118" cy="96" rx="15" ry="11" fill="#A16207"/>
+  <text x="120" y="148" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#3F6212">SOYBEAN</text>
+</svg>

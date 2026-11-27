@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none">
+  <rect width="240" height="160" rx="16" fill="#FEF3C7"/>
+  <circle cx="120" cy="80" r="46" fill="#FDE68A"/>
+  <path d="M120 124V44M120 62l-14-10M120 62l14-10M120 80l-16-11M120 80l16-11M120 98l-15-10M120 98l15-10" stroke="#B45309" stroke-width="5" stroke-linecap="round"/>
+  <text x="120" y="148" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#92400E">SHARBATI WHEAT</text>
+</svg>
